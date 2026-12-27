@@ -1,0 +1,10 @@
+.credentials.json
+inbox.jsonl
+processed.txt
+warm-heartbeat.txt
+qr*.png
+qr-url.txt
+media/
+outbox/
+sdk/
+node_modules/
